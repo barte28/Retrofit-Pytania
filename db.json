@@ -1,24 +1,24 @@
 {
   "pytania":[
   {
-    "tresc": "Stolicą Polski było",
-    "odpa": "Wilkowyje",
-    "odpb": "Gniezno",
-    "odpc": "Kowno",
+    "tresc": "Który jest rok",
+    "odpa": "2025",
+    "odpb": "2026",
+    "odpc": "2024",
     "poprawna": 1
   },
   {
-    "tresc": "Prezydentem Polski był",
-    "odpa": "Jarosław Kaczyński",
-    "odpb": "Lecha Wałęsa",
-    "odpc": "Paweł Kozioł",
+    "tresc": "Jakie mam imie",
+    "odpa": "Bartek",
+    "odpb": "Wojtek",
+    "odpc": "Kuba",
     "poprawna": 1
   },
   {
-    "tresc": "Ostatnie wybory to wybory",
-    "odpa": "parlamentarne",
-    "odpb": "prezydenckie",
-    "odpc": "samorządowe",
+    "tresc": "Gdzie mieszkam",
+    "odpa": "Warszawa",
+    "odpb": "Zabrze",
+    "odpc": "Katowice",
     "poprawna": 2
   }
 ]
